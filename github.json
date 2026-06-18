@@ -1,0 +1,27 @@
+radar-ppp/
+
+dashboard.py
+
+requirements.txt
+
+README.md
+
+database/
+
+    ppps.db
+
+src/
+
+    pncp_scraper.py
+    dou_scraper.py
+    ppi_scraper.py
+    bndes_scraper.py
+    classificacao.py
+
+exports/
+
+    radar_ppp.xlsx
+
+data/
+
+    ppps.json
